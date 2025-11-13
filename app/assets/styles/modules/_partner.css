@@ -1,0 +1,32 @@
+.partner {
+    background: linear-gradient(to top, #434343 0%, black 100%);
+
+    h2 {
+        color: $white;
+        text-align: left;
+        &::after {
+            content: "";
+            display: block;
+            width: 85px;
+            padding-top: 3px;
+            border-bottom: 2px solid #f9dd94;
+        }
+    }
+
+    &__logos {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 1rem;
+
+        img {
+            width: 150px;
+            padding: 1rem;
+            @mixin atMedium {
+                width: 200px;
+                padding: 1rem;
+            }
+            border-radius: 30px;
+        }
+    }
+}

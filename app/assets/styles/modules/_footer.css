@@ -1,0 +1,48 @@
+footer {
+    /*background: url('./assets/images/program-bg.png') no-repeat center;
+    background-size: cover;*/
+    background: $black;
+    color: $lightwhite;
+    padding-top: 4rem;
+}
+
+.footer {
+    display: block;
+    text-align: center;
+
+    @mixin atMedium {
+        display: flex;
+        justify-content: space-evenly;
+    }    
+
+    &__logo {
+        width: 250px;
+        margin: 0 auto 1.5rem auto; 
+        @mixin atMedium {
+            margin: 0;
+            width: 400px;
+        }
+    }
+
+    &__info {
+        div {
+            margin-bottom: 2.5rem;
+        }        
+    }
+}
+
+.footer > div {
+    margin-top: 2.5rem;
+    @mixin atMedium {
+        margin-top: 0;
+    }
+}
+
+.footer-text {
+    text-align: center;
+    padding: 20px;
+}
+
+.fa-clr {
+    font-size: 1.5rem;
+}

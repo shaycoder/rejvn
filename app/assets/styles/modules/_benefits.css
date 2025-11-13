@@ -1,0 +1,48 @@
+.benefits {
+    background: url('./assets/images/bg.png') no-repeat center;
+    background-size: cover;
+    color: $lightwhite;
+
+    &__sec {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        max-width: 800px;
+        margin: auto;
+        background: rgba(0, 0, 0, 0.5);
+        padding: 1rem;
+    }
+
+    /*.desc_sec {
+        background: url('./assets/images/bgg.webp') no-repeat center;
+        background-size: cover;
+    }*/
+
+    .img_sec {
+        align-self: center;
+        padding: .8rem;
+    }
+
+    &__img {
+        border-radius: 7px;
+    }
+
+    &__desc {
+        @mixin atMedium {
+            padding: .1rem;
+        }
+    }
+
+    p {
+        padding: 1rem;
+        font-weight: 400;
+    }
+
+    .fa-ul {
+        @mixin forSmall {
+            padding: 0;
+        }
+        font-family: 'Gill Sans', 'Gill Sans MT', 'Trebuchet MS', sans-serif;
+    }
+}
